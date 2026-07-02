@@ -103,7 +103,7 @@
     "@noble/ed25519": "2.3.0",
     "@ruvector/rabitq-wasm": "0.1.0",
     "semver": "7.7.3",
-    "yaml": "^2.8.0"
+    "yaml": "^2.8.3"
   },
   "optionalDependencies": {
     "agentbbs": "~0.1.0",
@@ -130,7 +130,7 @@
     "@ruvector/sona": "^0.1.6",
     "@ruvector/tiny-dancer": "^0.1.22",
     "agentdb": "^3.0.0-alpha.17",
-    "agentic-flow": "^2.0.14",
+    "agentic-flow": "^2.1.0",
     "ruvector": "^0.2.27"
   },
   "publishConfig": {
